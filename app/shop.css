@@ -926,3 +926,14 @@ model-viewer.viewer3d-stage { --poster-color: transparent; }
   .band-nav .nav { justify-content: space-between; }
   .band-top .brand-name { white-space: normal; display: block; font-size: 1.25rem; }
 }
+
+/* tablets and phones turned sideways: text keeps its size, and content stays clear of rounded screen corners and notches */
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+.band-inner, .main, .footer-inner, .footer > .fine, .announce, .closed-note {
+  padding-left: max(16px, env(safe-area-inset-left));
+  padding-right: max(16px, env(safe-area-inset-right));
+}
+@media (min-width: 700px) {
+  .band-inner, .main, .footer-inner, .footer > .fine { padding-left: max(28px, env(safe-area-inset-left)); padding-right: max(28px, env(safe-area-inset-right)); }
+}
+.chat-fab, .chat-box { right: max(16px, env(safe-area-inset-right)); }

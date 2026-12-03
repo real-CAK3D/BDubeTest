@@ -100,7 +100,7 @@ And pick a **starter password** for the dashboard (**ADMIN_PASSWORD**). You use 
    | `SUPABASE_SECRET_KEY` | the secret key from Supabase |
 
 6. Click **Deploy** and wait about 2 minutes. You'll see "Congratulations" and your web address.
-7. **Tell the shop its address:** project › **Settings** › **Environment Variables** › **Add Environment Variable**: key `NEXT_PUBLIC_SITE_URL`, value your address with `https://` (e.g. `https://dube-family-creations.vercel.app`) › **Save**. Then **Deployments** › **⋯** next to the newest › **Redeploy** › **Redeploy**.
+7. **Tell the shop its address:** project › **Settings** › **Environment Variables** › **Add Environment Variable**: type **Config** (not Secret: it's a public address, and Vercel refuses Secret for names starting with `NEXT_PUBLIC_`), key `NEXT_PUBLIC_SITE_URL`, value your address with `https://` and no slash at the end (e.g. `https://dube-family-creations.vercel.app`) › **Save**. Then **Deployments** › **⋯** next to the newest › **Redeploy** › **Redeploy**.
 
 That's the only back and forth: **Vercel needs the two values from Supabase**, and Supabase needs nothing from Vercel.
 

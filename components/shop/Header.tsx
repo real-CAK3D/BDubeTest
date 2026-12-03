@@ -12,15 +12,19 @@ export function Header({ s }: { s: SiteSettings }) {
   return (
     <>
       {season ? <SeasonBanner season={season} emoji={seasonEmoji(season)} /> : s.announcement ? <div className="announce">{s.announcement}</div> : null}
-      <header className="band">
-        <div className="band-inner">
+            <header className="band band-top">
+        <div className="band-inner band-brand">
           <Link href="/" className="brand">
-            <Logo s={s} size={54} decorative />
+            <Logo s={s} size={64} decorative />
             <span className="brand-name">{s.businessName}</span>
           </Link>
-          <NavLinks links={resolveMenu(s).filter((m) => m.top && !m.off).map((m) => ({ href: m.href, label: m.label }))} />
         </div>
       </header>
+      <div className="band band-nav">
+        <div className="band-inner">
+          <NavLinks links={resolveMenu(s).filter((m) => m.top && !m.off).map((m) => ({ href: m.href, label: m.label }))} />
+        </div>
+      </div>
       {!s.storeOpen ? <div className="closed-note">{s.closedMessage}</div> : null}
     </>
   );

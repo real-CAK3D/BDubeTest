@@ -1,8 +1,8 @@
 -- Everything the shop needs in Supabase, in one go.
--- You normally DON'T need this: the site creates all of it by itself the first
--- time it runs after Supabase is connected in Vercel. Use it only if the
--- Setup page says the table couldn't be created: open Supabase > SQL Editor,
--- paste this whole file, press Run.
+-- Run this ONCE when you set up Supabase: open Supabase > SQL Editor > New query,
+-- paste this whole file, press Run. It should say "Success. No rows returned."
+-- Safe to run again any time. Without it the site shows
+-- "Supabase is connected but the shop table isn't set up yet".
 --
 -- What it makes:
 --   shop_kv       one table that holds the shop's settings, products, orders,

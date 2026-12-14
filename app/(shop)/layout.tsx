@@ -14,6 +14,13 @@ import { payOptions } from "@/lib/pay-options";
 
 export const dynamic = "force-dynamic";
 
+/** A short code that changes whenever the logo or tab icon is replaced. */
+function iconVersion(s: { favicon?: string; logo?: string }) {
+  let h = 0;
+  for (const c of `${s.favicon ?? ""}|${s.logo ?? ""}`) h = (h * 31 + c.charCodeAt(0)) | 0;
+  return (h >>> 0).toString(36);
+}
+
 export async function generateMetadata(): Promise<Metadata> {
   const s = await shopSettings();
   const url = process.env.NEXT_PUBLIC_SITE_URL;
@@ -22,7 +29,8 @@ export async function generateMetadata(): Promise<Metadata> {
     metadataBase: url ? new URL(url) : undefined,
     title: { default: `${s.businessName}`, template: `%s | ${s.businessName}` },
     description: s.tagline || s.heroText,
-    icons: s.favicon || s.logo ? { icon: [16, 32, 48, 192].map((n) => ({ url: `/api/favicon?s=${n}`, sizes: `${n}x${n}`, type: "image/png" })), apple: { url: "/api/favicon?s=180", sizes: "180x180" } } : undefined,
+    // v= changes whenever the logo or tab icon changes, so tablets and computers that kept the old icon fetch the new one
+    icons: s.favicon || s.logo ? { icon: [16, 32, 48, 192].map((n) => ({ url: `/api/favicon?s=${n}&v=${iconVersion(s)}`, sizes: `${n}x${n}`, type: "image/png" })), apple: { url: `/api/favicon?s=180&v=${iconVersion(s)}`, sizes: "180x180" } } : undefined,
     verification: {
       google: s.verify?.google || undefined,
       other: {

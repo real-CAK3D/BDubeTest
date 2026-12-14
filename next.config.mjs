@@ -40,6 +40,10 @@ const nextConfig = {
   env: { NEXT_PUBLIC_APP_VERSION: version, NEXT_PUBLIC_BUILD: build },
   poweredByHeader: false,
   // basic protections on every page
+  // Browsers (iPad Safari especially) ask for /favicon.ico on their own; give them the shop's icon.
+  async rewrites() {
+    return [{ source: "/favicon.ico", destination: "/api/favicon?s=48" }];
+  },
   async headers() {
     return [
       {

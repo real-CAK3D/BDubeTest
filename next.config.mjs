@@ -4,7 +4,10 @@ import { readFileSync } from "fs";
 const version = JSON.parse(readFileSync(new URL("./package.json", import.meta.url), "utf8")).version;
 const d = new Date();
 const pad = (n) => String(n).padStart(2, "0");
-const build = `${String(d.getUTCFullYear()).slice(2)}${pad(d.getUTCMonth() + 1)}${pad(d.getUTCDate())}${pad(d.getUTCHours())}${pad(d.getUTCMinutes())}`;
+const buildNow = `${String(d.getUTCFullYear()).slice(2)}${pad(d.getUTCMonth() + 1)}${pad(d.getUTCDate())}${pad(d.getUTCHours())}${pad(d.getUTCMinutes())}`;
+// Set once per build: the build's helper processes read this file again and must all get the same number,
+// even if the clock moves to the next minute partway through.
+const build = (process.env.SHOP_BUILD_STAMP ||= buildNow);
 
 const MEANING_FILES = ["./models/minilm/**", "./node_modules/onnxruntime-web/dist/ort.node.min.mjs", "./node_modules/onnxruntime-web/dist/ort-wasm-simd-threaded.mjs", "./node_modules/onnxruntime-web/dist/ort-wasm-simd-threaded.wasm"];
 

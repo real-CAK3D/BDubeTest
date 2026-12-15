@@ -1,26 +1,66 @@
-# Handover: getting Dube Family Creations ready to sell
+<div align="center">
 
-This is the step-by-step list for putting the shop on the owner's own accounts and taking it live. Every step says exactly where to go, what to click, and what to paste.
+<img src="public/images/logo.webp" alt="Dube Family Creations" width="140">
 
-- **Part 0** is for **CAK3D** (the builder): handing over the code, and cleaning up afterwards.
-- **Part 1** is for **the owner**: his own GitHub, Supabase (database) and Vercel (website), connected to each other. About 30 minutes, once.
-- **Parts 2 to 6**: the owner fills in the shop and connects payments. Almost all of it happens inside the shop's own dashboard.
-- **Part 7** is for later, when the shop gets its own web address (domain).
+# Owner setup guide
 
-**Every secret, key and password** the shop uses is listed in **[.env.example](.env.example)**: what each one is for, where to get it, and where to paste it. Real values never go on GitHub. They go in Vercel's Environment Variables or the dashboard's **Accounts & keys**, and a copy of each belongs in a password manager (Bitwarden, 1Password, iCloud Keychain or Google Password Manager).
+**Put the shop on your own accounts and get it ready to sell, one step at a time.**
 
-Everything below is on free plans. The only costs are the usual payment fees (Stripe or PayPal, about 3% per sale) and, later, a domain name (about $10 to $20 a year).
+[About the shop](README.md) · [How everything works](GUIDE.md) · [Changing the code](CUSTOMIZE.md)
 
-### What comes with the code
+</div>
+
+---
+
+## At a glance
+
+Every step says where to go, what to click and what to paste. Do **Part 1** first, in order. After that, almost everything happens inside the shop's own dashboard.
+
+| Part | What you get | Time |
+|---|---|---|
+| **[1. Your own accounts](#part-1-the-owner-your-own-accounts-about-30-minutes-once)** | The shop online, saving to your own database | 30 min, once |
+| **[2. Your shop's details](#part-2-your-shops-details-15-minutes)** | Sales tax, contact details, policies, link page | 15 min |
+| **[3. Getting paid](#part-3-getting-paid-20-minutes)** | Cards, Apple Pay, PayPal, Venmo, Cash App, Zelle | 20 min |
+| **[4. Business phone number](#part-4-a-free-business-phone-number-google-voice-10-minutes)** | A free number that keeps yours private | 10 min |
+| **[5. Phone alerts](#part-5-phone-notifications-and-alerts-10-minutes)** | A buzz for every order, and if the site goes down | 10 min |
+| **[6. Extras](#part-6-optional-extras)** | Shipping labels, selling on Facebook and Google | Optional |
+| **[7. Your own web address](#part-7-when-the-shop-gets-its-own-web-address-domain)** | `yourshop.com` and customer emails | Later |
+
+Stuck? See **[Common problems](#common-problems)**. Looking for a page or login? See **[Where things are](#where-things-are-quick-reference)**.
+
+**What it costs:** everything below is on free plans. The only costs are the usual payment fees (Stripe or PayPal, about 3% per sale) and, later, a domain name (about $10 to $20 a year).
+
+### How the accounts connect
+
+```mermaid
+flowchart LR
+    G[GitHub<br>the code] -->|every change rebuilds| V[Vercel<br>runs the website]
+    S[(Supabase<br>orders, products, photos)] -->|address + secret key<br>pasted into Vercel| V
+    V --> W([Your shop])
+    V --> D([Your dashboard, /admin])
+    D -->|saves a copy of every setting| G
+```
+
+The only back and forth: **Vercel needs two values from Supabase.** Supabase needs nothing from Vercel.
+
+### Keep your passwords safe
+
+- Save a copy of every key and password in a password manager (Bitwarden, 1Password, iCloud Keychain or Google Password Manager).
+- Real values go only in Vercel's **Environment Variables** or the dashboard's **Accounts & keys**. **Never on GitHub**, and never in a text, email or chat.
+- **[.env.example](.env.example)** lists every secret the shop uses: what it's for, where to get it, and where to paste it.
+
+<details>
+<summary><b>What comes with the code</b></summary>
 
 - The whole shop: pages, products, photos, words, settings, the dashboard.
 - **Automatic checks on GitHub**: every change must build and pass a security audit, and Dependabot opens a pull request each week when a package the shop uses gets a security fix.
 - **A daily self-check** (it sends the owner's phone a notification if something important breaks) and a weekly backup.
 - **Automatic sales tax**: once the shop's ZIP is typed in (Part 2), the shop knows its state and charges that state's typical rate on orders shipped there; other states get no tax.
 
----
+</details>
 
-## Part 0: CAK3D (the builder)
+<details>
+<summary><b>Part 0: for CAK3D, the builder (the owner can skip this)</b></summary>
 
 ### Before handing over: test on your own accounts (optional)
 
@@ -40,6 +80,8 @@ Delete your test copies so only his runs:
 1. Vercel › project **bdtest** › **Settings** › **General** › bottom › **Delete Project**.
 2. Supabase › project **Dube Family Creations** › **Project Settings** › **General** › bottom › **Delete project**. (Unpause Arachnotes afterwards if you want it back: Supabase › **Arachnotes** › **Restore project**.)
 3. In GitHub, he can remove you as a collaborator if he likes: repository › **Settings** › **Collaborators**.
+
+</details>
 
 ---
 
@@ -102,14 +144,16 @@ And pick a **starter password** for the dashboard (**ADMIN_PASSWORD**). You use 
 6. Click **Deploy** and wait about 2 minutes. You'll see "Congratulations" and your web address.
 7. **Tell the shop its address:** project › **Settings** › **Environment Variables** › **Add Environment Variable**: type **Config** (not Secret: it's a public address, and Vercel refuses Secret for names starting with `NEXT_PUBLIC_`), key `NEXT_PUBLIC_SITE_URL`, value your address with `https://` and no slash at the end (e.g. `https://dube-family-creations.vercel.app`) › **Save**. Then **Deployments** › **⋯** next to the newest › **Redeploy** › **Redeploy**.
 
-That's the only back and forth: **Vercel needs the two values from Supabase**, and Supabase needs nothing from Vercel.
-
 ### 6. First sign-in and check it all connected (3 minutes)
 
 1. Open your address with **`/admin`** on the end, e.g. `https://dube-family-creations.vercel.app/admin`. Bookmark it, or add it to your home screen (Safari: **Share** › **Add to Home Screen**; Chrome: **⋮** › **Add to Home screen**).
 2. **Your name:** your first name. **Password:** your starter password.
 3. Choose your own password (8+ characters) and add your email (used if you ever forget it). **Save and continue**.
-4. Menu › **Site health**: **Saving data** should say **Saved in Supabase** with a green check. (If it says it can't save, check the two Supabase values in Vercel for typos, then redeploy. If it mentions the table, run step 3.4 again.)
+4. Menu › **Site health**: **Saving data** should say **Saved in Supabase** with a green check. If it doesn't, see [Common problems](#common-problems).
+
+<img src="docs/screenshots/admin-health.jpg" alt="The Site health page">
+
+<sub>Site health lists what's working and what still needs doing. Orange and red lines are normal at first: they clear as you go through Parts 2 to 5. This picture is from a practice copy, so yours should say Saved in Supabase.</sub>
 
 > The shop's **Help** button (the **?** at the top) explains every page. **Setup** in the menu shows these steps with green checkmarks as you finish them.
 
@@ -157,6 +201,10 @@ To check or fine-tune it: **Settings** › **Payments & tax** › **Sales tax**.
 3. Check the **About** tab (your story) and **Policies & footer** (the small print at the bottom).
 4. **Save changes**.
 
+<img src="docs/screenshots/admin-words.jpg" alt="The Words and logos page, with its tabs across the top">
+
+**Your logo:** upload it in the **Logos & photos** tab. For the **Browser tab icon**, use a **square** picture, 512 × 512 or bigger. The icon is cut to a square, so a wide logo loses its sides.
+
 ### 3. Which state's laws apply to your terms
 
 Menu › **Words & logos** › **Policies & footer** › **State whose laws apply**: type your state, e.g. `Oklahoma`. **Save changes**.
@@ -172,6 +220,12 @@ Menu › **Link page**: your picture, name, short bio and a look. Copy **Your li
 ## Part 3: Getting paid (20 minutes)
 
 Pick any or all. Customers choose in the cart.
+
+| Way to pay | What you need | Order marked paid |
+|---|---|---|
+| **Card, Apple Pay, Google Pay** | A Stripe account | By itself |
+| **PayPal, Venmo, Pay Later** | A PayPal Business account | By itself |
+| **Cash App, Venmo, Zelle, cash** | Just your username or number | You tap **Got it: mark paid** |
 
 ### Card, Apple Pay, Google Pay (Stripe)
 
@@ -226,9 +280,20 @@ Keeps your personal number private. Calls and texts ring on your phone through t
 
 ### New orders on your phone
 
+<table>
+<tr>
+<td width="32%"><img src="docs/screenshots/phone-admin.jpg" alt="The dashboard on a phone"></td>
+<td>
+
 1. Add the dashboard to your home screen (Part 1, step 6) and open it from there.
 2. Menu › **Settings** › **Notifications** › **Turn on notifications** › **Allow**.
 3. Press **Send a test**. You'll also see the number of unread notifications on the app icon.
+
+**On an iPhone**, notifications only work from the home-screen app, not from a Safari tab, and need iOS 16.4 or newer.
+
+</td>
+</tr>
+</table>
 
 ### Get told if the website goes down (UptimeRobot, free)
 
@@ -279,20 +344,39 @@ Buying a domain isn't part of this handover. Once you have one, here's where it 
 
 ---
 
+## Common problems
+
+| What you see | What it means | Fix |
+|---|---|---|
+| "Photo storage isn't connected yet" | Vercel can't see the Supabase values | Check `SUPABASE_URL` and `SUPABASE_SECRET_KEY` in Vercel (spelling, **Production** ticked), then redeploy |
+| "Supabase is connected but the shop table isn't set up yet" | The SQL step was skipped | Do Part 1, step 3.4 |
+| Vercel's logs say "violates row-level security policy" or 401 | The publishable key was pasted instead of the secret one | Put the `sb_secret_…` key in `SUPABASE_SECRET_KEY`, then redeploy |
+| Vercel won't save `NEXT_PUBLIC_SITE_URL` as a Secret | Public values can't be secret | Choose type **Config** instead |
+| You changed a value in Vercel and nothing happened | Vercel only reads them when it builds | **Deployments** › **⋯** › **Redeploy** |
+| The browser tab shows your old logo | The browser kept its saved copy | Reload the page, or close the tab and open it again |
+| The tab icon cuts off your logo | The logo is wide and the icon is square | Upload a square **Browser tab icon** (**Words & logos** › **Logos & photos**) |
+| You forgot your dashboard password | | **Forgot your password?** on the sign-in page, or ask the other person to tap **Reset** next to your name |
+
+More answers are in [GUIDE.md](GUIDE.md#faq) and under the **?** button in the dashboard.
+
+---
+
 ## Where things are (quick reference)
 
-Replace `YOUR-SHOP` with your Vercel address (or your domain later).
+If you get your own domain later (Part 7), use it in place of `dube-family-creations.vercel.app`.
 
 | What | Where |
 | --- | --- |
-| Shop | https://YOUR-SHOP.vercel.app |
-| Dashboard | https://YOUR-SHOP.vercel.app/admin |
-| Health check address (for UptimeRobot) | https://YOUR-SHOP.vercel.app/api/health |
-| Product list for Google / Facebook | https://YOUR-SHOP.vercel.app/feed.xml |
-| Link-in-bio page | https://YOUR-SHOP.vercel.app/socials |
+| Shop | https://dube-family-creations.vercel.app |
+| Dashboard | https://dube-family-creations.vercel.app/admin |
+| Health check address (for UptimeRobot) | https://dube-family-creations.vercel.app/api/health |
+| Product list for Google / Facebook | https://dube-family-creations.vercel.app/feed.xml |
+| Link-in-bio page | https://dube-family-creations.vercel.app/socials |
 | Website hosting and its secrets | vercel.com › your project › **Settings** › **Environment Variables** |
-| Code | github.com › your **bdubetest** repository |
+| Code | github.com › your shop's repository |
 | Database and photos | supabase.com › your project **Dube Family Creations** |
 | Keys (Stripe, PayPal, Resend, GitHub, Shippo, AI) | Dashboard › **Accounts & keys** (stored encrypted) |
 | Everything else (prices, words, tax, payments) | Dashboard |
 | List of every secret | [.env.example](.env.example) |
+
+<sub>Screenshots are from a test copy of the site with demo data.</sub>

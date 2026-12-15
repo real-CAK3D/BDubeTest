@@ -73,7 +73,7 @@ Optional: rename it under the repository's **Settings > General > Repository nam
 
    | Name | Value |
    |---|---|
-   | `ADMIN_PASSWORD` | The dashboard password. Use `bdube123` for now; change it any time in **Settings > Password & security**. |
+   | `ADMIN_PASSWORD` | The dashboard password. Make up your own (8+ characters, not used anywhere else); change it any time in **Settings > Password & security**. |
    | `AUTH_SECRET` | 40 or more random characters. Mash the keyboard; you'll never type it again. **Never change it once you have real orders**: customer details are stored encrypted with it. |
    | `OWNER_RESET_CODE` | Optional. A secret phrase that lets you reset a forgotten password from the sign-in page if you have no email set. |
    | `NEXT_PUBLIC_SITE_URL` | Your web address, e.g. `https://bdubetest.vercel.app` (add it after step 7 picks the name). Emails and gift cards link to it. If you change your address later, change this too and redeploy. |
@@ -85,7 +85,7 @@ Optional: rename it under the repository's **Settings > General > Repository nam
 
 ### Step 3: Log in to your dashboard, 1 minute
 1. Open your web address with `/admin` on the end, for example `https://bdubetest.vercel.app/admin`.
-2. Type **your name** and the starter password (`bdube123`).
+2. Type **your name** and the starter password (your `ADMIN_PASSWORD`).
 3. The dashboard asks you to **choose your own password** (and an email for resets). Your wife does the same on her phone with her name and the same starter password, then picks her own. Both of you can be signed in at once.
 4. On your iPhone, open the same address in **Safari** and tap **Share > Add to Home Screen**. It becomes an app called Shop HQ.
 5. Optional but recommended: in **Settings > Password & security**, turn on the **lock screen** (a 4-digit PIN asked for before the password).

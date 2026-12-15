@@ -1,84 +1,136 @@
-# Shop guide
-
 <!-- Generated from lib/help.ts by `npm run guide`. Edit that file, not this one. -->
 
-How each part of the site works. The same guide is in the dashboard under the ? button.
+<div align="center">
 
+<img src="public/images/logo.webp" alt="Dube Family Creations" width="140">
+
+# Shop guide
+
+**How each part of the shop and its dashboard works.**
+
+[About the shop](README.md) · [Owner setup guide](HANDOVER.md) · [Changing the code](CUSTOMIZE.md)
+
+</div>
+
+---
+
+## At a glance
+
+The same guide is in the dashboard: tap the **?** button and it opens at the page you're on.
+
+| I want to... | Read |
+|---|---|
+| Add an item or change a price | [Products](#products) |
+| Ship an order | [Orders](#orders) |
+| Change the words, logo or tab icon | [Words & logos](#words) |
+| Change the colors or layout | [Look & layout](#look) |
+| Get paid | [Ways to pay (PayPal, Venmo, Cash App, Zelle)](#ways-to-pay) |
+| Make a promo code or gift card | [Discounts, codes and gift cards](#discounts) |
+| Get a buzz for every order | [Put the dashboard on your iPhone](#phone-app) |
+| Answer customers' questions | [Chat (Ask us)](#chat) |
+| Let someone else sign in, or reset a password | [Password, lock screen and signed-in devices](#security) |
+| Fix something that isn't working | [Common problems](#faq) |
+
+<a id="contents"></a>
 ## Contents
 
-**Start here**
+### Start here: topics
 
-- [How it all fits together](#overview): The shop customers see, the dashboard you run it from, and the services behind them.
-- [Setting everything up](#setup): GitHub, Vercel, Supabase and Stripe, step by step.
-- [Put the dashboard on your iPhone](#phone-app): Install it like an app and get a buzz for every order.
-- [First-day checklist](#first-steps): Make the site yours before sharing the link.
+| Topic | What it covers |
+|---|---|
+| [How it all fits together](#overview) | The shop customers see, the dashboard you run it from, and the services behind them. |
+| [Setting everything up](#setup) | GitHub, Vercel, Supabase and Stripe, step by step. |
+| [Put the dashboard on your iPhone](#phone-app) | Install it like an app and get a buzz for every order. |
+| [First-day checklist](#first-steps) | Make the site yours before sharing the link. |
 
-**Dashboard pages**
+### Dashboard pages: topics
 
-- [Dashboard](#dashboard): Sales, orders, profit and visitors.
-- [Orders](#orders): Every paid order, where to ship it, and its status.
-- [Products](#products): Add, edit, hide and price your items.
-- [Designs (decals & engravings)](#designs): Your artwork library, and which items and sizes each design fits.
-- [Money (income & expenses)](#money): What came in, what went out, and what you kept.
-- [Customers](#customers): Who's buying, how often, and how much.
-- [Words & logos](#words): Every word customers see, plus logos, photos, policies and extra pages.
-- [Our work (gallery)](#gallery): Show off finished pieces with photos and a description.
-- [Password, lock screen and signed-in devices](#security): Who can get in, and how your customers' details are kept private.
-- [Live now](#live): How many people are on the shop this minute, and who's signed in to the dashboard.
-- [Discounts, codes and gift cards](#discounts): Promo codes, sending them to customers, military and bulk discounts, gift cards, cart reminders.
-- [Shipping labels](#labels): Buy and print postage from an order; the tracking number fills itself in.
-- [Blanks (stock to engrave)](#blanks): Count the plain pieces you engrave and get warned before you run out.
-- [Previews: design on a photo, 3D, scans and 360°](#previews): Extra ways for customers to see an item, set at the bottom of each item in Products.
-- [Chat (Ask us)](#chat): A chat button on the shop that answers customers' questions from your own answers.
-- [Live chat](#live-chat): Chat with customers on the shop yourself while you're available.
-- [Seasonal banners](#seasonal): Holiday banners at the top of the shop that come and go by themselves.
-- [Link page (Socials)](#link-page): One link for your Instagram, TikTok and Facebook bio, like Linktree.
-- [Ways to pay (PayPal, Venmo, Cash App, Zelle)](#ways-to-pay): Take payments without relying only on Stripe.
-- [Sales tax](#sales-tax): Tax added by where each order goes, with every way to pay.
-- [Sell on Facebook, Instagram & Google](#sell-online): List your items in Facebook & Instagram Shops, Google Shopping and Pinterest.
-- [Site health and backups](#site-health): What's working, backups, and alerts if the site goes down.
-- [Customer accounts, search and saved items](#customer-accounts): What customers see: Your orders, the ♥ and the search.
-- [What's to come](#coming-soon): Show customers what you're working on and find out what they want most.
-- [Team chat](#team-chat): Message each other inside the dashboard.
-- [Hide instead of delete](#hiding): Take text, steps, photos, links or chat answers off the shop without losing them.
-- [Links (Facebook, Instagram, phone...)](#links): Your social pages and contact links, each with its own icon.
-- [Order codes, QR codes, packing slips and labels](#codes): One code per order that ties the receipt, packing slip and box together.
-- [Insights (charts)](#insights): Charts of sales, what's selling, busy hours and where orders ship.
-- [Watermark](#watermark): Stamp your name or logo on shop photos, on or off at any time.
-- [Advertising and getting found](#advertising): Facebook and Instagram Shop, Google free listings, sharing.
-- [Pages & menu](#pages): Add, remove, rename and order the shop's pages.
-- [Customize dashboard](#customize): Colors, dark mode, home screen sections, menu order and the phone's bottom bar.
-- [Custom order requests](#requests): The request form, quoting a price, and saying no politely.
-- [Reviews](#reviews): Customer reviews with photos. You approve each one.
-- [Look & layout](#look): Themes and page layouts, with a live preview.
-- [Settings](#settings): Store options, checkout, notifications, password and your accounts.
-- [Accounts & keys](#keys): One spot for every service: sign-in links, API keys, saved logins and your own links.
-- [Inbox](#inbox): Messages from your shop's contact form.
-- [Discounts](#discount-codes): Coupons and promo codes, made in Stripe.
-- [Notifications](#notifications): New orders, refunds and low stock.
+| Topic | What it covers |
+|---|---|
+| [Dashboard](#dashboard) | Sales, orders, profit and visitors. |
+| [Orders](#orders) | Every paid order, where to ship it, and its status. |
+| [Products](#products) | Add, edit, hide and price your items. |
+| [Designs (decals & engravings)](#designs) | Your artwork library, and which items and sizes each design fits. |
+| [Money (income & expenses)](#money) | What came in, what went out, and what you kept. |
+| [Customers](#customers) | Who's buying, how often, and how much. |
+| [Words & logos](#words) | Every word customers see, plus logos, photos, policies and extra pages. |
+| [Our work (gallery)](#gallery) | Show off finished pieces with photos and a description. |
+| [Password, lock screen and signed-in devices](#security) | Who can get in, and how your customers' details are kept private. |
+| [Live now](#live) | How many people are on the shop this minute, and who's signed in to the dashboard. |
+| [Discounts, codes and gift cards](#discounts) | Promo codes, sending them to customers, military and bulk discounts, gift cards, cart reminders. |
+| [Shipping labels](#labels) | Buy and print postage from an order; the tracking number fills itself in. |
+| [Blanks (stock to engrave)](#blanks) | Count the plain pieces you engrave and get warned before you run out. |
+| [Previews: design on a photo, 3D, scans and 360°](#previews) | Extra ways for customers to see an item, set at the bottom of each item in Products. |
+| [Chat (Ask us)](#chat) | A chat button on the shop that answers customers' questions from your own answers. |
+| [Live chat](#live-chat) | Chat with customers on the shop yourself while you're available. |
+| [Seasonal banners](#seasonal) | Holiday banners at the top of the shop that come and go by themselves. |
+| [Link page (Socials)](#link-page) | One link for your Instagram, TikTok and Facebook bio, like Linktree. |
+| [Ways to pay (PayPal, Venmo, Cash App, Zelle)](#ways-to-pay) | Take payments without relying only on Stripe. |
+| [Sales tax](#sales-tax) | Tax added by where each order goes, with every way to pay. |
+| [Sell on Facebook, Instagram & Google](#sell-online) | List your items in Facebook & Instagram Shops, Google Shopping and Pinterest. |
+| [Site health and backups](#site-health) | What's working, backups, and alerts if the site goes down. |
+| [Customer accounts, search and saved items](#customer-accounts) | What customers see: Your orders, the ♥ and the search. |
+| [What's to come](#coming-soon) | Show customers what you're working on and find out what they want most. |
+| [Team chat](#team-chat) | Message each other inside the dashboard. |
+| [Hide instead of delete](#hiding) | Take text, steps, photos, links or chat answers off the shop without losing them. |
+| [Links (Facebook, Instagram, phone...)](#links) | Your social pages and contact links, each with its own icon. |
+| [Order codes, QR codes, packing slips and labels](#codes) | One code per order that ties the receipt, packing slip and box together. |
+| [Insights (charts)](#insights) | Charts of sales, what's selling, busy hours and where orders ship. |
+| [Watermark](#watermark) | Stamp your name or logo on shop photos, on or off at any time. |
+| [Advertising and getting found](#advertising) | Facebook and Instagram Shop, Google free listings, sharing. |
+| [Pages & menu](#pages) | Add, remove, rename and order the shop's pages. |
+| [Customize dashboard](#customize) | Colors, dark mode, home screen sections, menu order and the phone's bottom bar. |
+| [Custom order requests](#requests) | The request form, quoting a price, and saying no politely. |
+| [Reviews](#reviews) | Customer reviews with photos. You approve each one. |
+| [Look & layout](#look) | Themes and page layouts, with a live preview. |
+| [Settings](#settings) | Store options, checkout, notifications, password and your accounts. |
+| [Accounts & keys](#keys) | One spot for every service: sign-in links, API keys, saved logins and your own links. |
+| [Inbox](#inbox) | Messages from your shop's contact form. |
+| [Discounts](#discount-codes) | Coupons and promo codes, made in Stripe. |
+| [Notifications](#notifications) | New orders, refunds and low stock. |
 
-**GitHub**
+### GitHub: topics
 
-- [The backup file on GitHub](#site-variables): A copy of every word, price, product and setting, with history.
-- [Code edit points](#edit-points): Labeled spots in the code for bigger changes.
+| Topic | What it covers |
+|---|---|
+| [The backup file on GitHub](#site-variables) | A copy of every word, price, product and setting, with history. |
+| [Code edit points](#edit-points) | Labeled spots in the code for bigger changes. |
 
-**Payments & services**
+### Payments & services: topics
 
-- [Payments: Stripe, Apple Pay, Google Pay](#payments): How customers pay and how you get paid.
-- [Selling items made in Stripe](#stripe-products): Make products in Stripe and they appear in the shop.
-- [GitHub, Vercel and storage](#services): Where the site lives and where your data is kept.
-- [What customers see](#customer-view): A walk through the shop from a customer's side.
+| Topic | What it covers |
+|---|---|
+| [Payments: Stripe, Apple Pay, Google Pay](#payments) | How customers pay and how you get paid. |
+| [Selling items made in Stripe](#stripe-products) | Make products in Stripe and they appear in the shop. |
+| [GitHub, Vercel and storage](#services) | Where the site lives and where your data is kept. |
+| [What customers see](#customer-view) | A walk through the shop from a customer's side. |
 
-**Troubleshooting**
+### Troubleshooting: topics
 
-- [Common problems](#faq): Quick fixes for things that go sideways.
+| Topic | What it covers |
+|---|---|
+| [Common problems](#faq) | Quick fixes for things that go sideways. |
+
+---
 
 ## Start here
 
 <a id="overview"></a>
+
 ### How it all fits together
 
 _The shop customers see, the dashboard you run it from, and the services behind them._
+
+<table>
+<tr>
+<td><img src="docs/screenshots/shop-home.jpg" alt="The shop"></td>
+<td><img src="docs/screenshots/admin-dashboard.jpg" alt="The dashboard"></td>
+</tr>
+<tr>
+<td align="center"><sub>The shop</sub></td>
+<td align="center"><sub>The dashboard</sub></td>
+</tr>
+</table>
 
 Your site has two sides:
 
@@ -96,7 +148,10 @@ API keys for Stripe and any other service go on the **Keys** page. The **Setup**
 
 > **Tip:** Everything you change in the dashboard shows on the shop right away. A backup copy is also saved to GitHub (see **The backup file on GitHub**).
 
+<sub>[Back to contents](#contents)</sub>
+
 <a id="setup"></a>
+
 ### Setting everything up
 
 _GitHub, Vercel, Supabase and Stripe, step by step._
@@ -107,10 +162,17 @@ The same steps are in `SETUP.md` on GitHub, so you can follow along on another s
 
 > **Tip:** The dashboard's **Finish setting up** box shows how many required steps are left and disappears when they're all done.
 
+<sub>[Back to contents](#contents)</sub>
+
 <a id="phone-app"></a>
+
 ### Put the dashboard on your iPhone
 
 _Install it like an app and get a buzz for every order._
+
+<img src="docs/screenshots/phone-admin.jpg" alt="The dashboard on a phone" width="260">
+
+<sub>The dashboard on a phone</sub>
 
 1. Open Safari and go to your site's address with `/admin` on the end. Log in.
 2. Tap the **Share** button (square with an arrow), then **Add to Home Screen**, then **Add**.
@@ -126,7 +188,10 @@ Every notification shows up on its own on your lock screen and in Notification C
 
 > **Tip:** iPhones only allow notifications from the home-screen app, not from a Safari tab, and need iOS 16.4 or newer.
 
+<sub>[Back to contents](#contents)</sub>
+
 <a id="first-steps"></a>
+
 ### First-day checklist
 
 _Make the site yours before sharing the link._
@@ -138,9 +203,14 @@ _Make the site yours before sharing the link._
 5. **Settings**: check shipping prices and your checkout options.
 6. Place a test order (see **Payments**) and watch it arrive in **Orders**.
 
+<sub>[Back to contents](#contents)</sub>
+
+---
+
 ## Dashboard pages
 
 <a id="dashboard"></a>
+
 ### Dashboard
 
 _Sales, orders, profit and visitors._
@@ -158,7 +228,10 @@ Boxes under the totals flag things that need you: orders waiting to ship and ite
 
 > **Tip:** **Finish setting up** shows what's left to connect. Tap a line to jump to that step. It disappears once everything is done.
 
+<sub>[Back to contents](#contents)</sub>
+
 <a id="orders"></a>
+
 ### Orders
 
 _Every paid order, where to ship it, and its status._
@@ -182,10 +255,17 @@ The filter buttons at the top show only orders waiting to ship, shipped, or deli
 
 > **Tip:** Customers get their payment receipt from Stripe (turn it on in Stripe > Settings > Customer emails). Changing a status by itself doesn't email anyone; the ship button does.
 
+<sub>[Back to contents](#contents)</sub>
+
 <a id="products"></a>
+
 ### Products
 
 _Add, edit, hide and price your items._
+
+<img src="docs/screenshots/admin-products.jpg" alt="The Products page">
+
+<sub>The Products page</sub>
 
 Tap **Add item**, or tap an existing item to edit it. The switch on the right of each item shows or hides it in the shop instantly.
 
@@ -209,7 +289,10 @@ Products you make in Stripe show up here on their own, marked **From Stripe**. C
 
 > **Tip:** Hiding an item is safer than deleting it: you keep the details for later.
 
+<sub>[Back to contents](#contents)</sub>
+
 <a id="designs"></a>
+
 ### Designs (decals & engravings)
 
 _Your artwork library, and which items and sizes each design fits._
@@ -228,7 +311,10 @@ When someone orders with a design, the order shows that design's picture, your l
 
 > **Tip:** The 8 starter designs are simple placeholders. Replace them with your own artwork, or delete them.
 
+<sub>[Back to contents](#contents)</sub>
+
 <a id="money"></a>
+
 ### Money (income & expenses)
 
 _What came in, what went out, and what you kept._
@@ -242,7 +328,10 @@ _What came in, what went out, and what you kept._
 
 > **Tip:** Stripe keeps a small fee from each payment. It's listed in your Stripe dashboard. Log it here under **Fees** if you want it counted in profit. Keep receipts for taxes; this page is a helper, not an accountant.
 
+<sub>[Back to contents](#contents)</sub>
+
 <a id="customers"></a>
+
 ### Customers
 
 _Who's buying, how often, and how much._
@@ -251,10 +340,17 @@ Everyone who has placed an order, with their total spent and last order date. **
 
 **Email sign-ups** lists people who asked for updates from your shop's footer. **Download list** saves it for an email tool like Mailchimp or Kit. **Download spreadsheet** saves your customer list.
 
+<sub>[Back to contents](#contents)</sub>
+
 <a id="words"></a>
+
 ### Words & logos
 
 _Every word customers see, plus logos, photos, policies and extra pages._
+
+<img src="docs/screenshots/admin-words.jpg" alt="The Words &amp; logos page">
+
+<sub>The Words &amp; logos page</sub>
 
 Everything written on the shop can be changed here, split into tabs:
 
@@ -270,7 +366,10 @@ Tap **Save changes** at the bottom when you're done. Changes show on the site ri
 
 > **Tip:** Policies are plain starting points, not legal advice. {business}, {email} and {state} fill in automatically.
 
+<sub>[Back to contents](#contents)</sub>
+
 <a id="gallery"></a>
+
 ### Our work (gallery)
 
 _Show off finished pieces with photos and a description._
@@ -286,7 +385,10 @@ _Show off finished pieces with photos and a description._
 
 > **Tip:** Use the up and down arrows on the list to choose the order pieces appear in.
 
+<sub>[Back to contents](#contents)</sub>
+
 <a id="security"></a>
+
 ### Password, lock screen and signed-in devices
 
 _Who can get in, and how your customers' details are kept private._
@@ -297,7 +399,7 @@ There's no login link on the shop. Tap the **version number** at the very bottom
 
 #### Your own password
 
-The first time each of you signs in, type **your name** and the **starter password** (`bdube123` until you change it). The dashboard then asks you to **choose your own password** (and an email, for resets). From then on you sign in with your name and your own password; your wife does the same with hers.
+The first time each of you signs in, type **your name** and the **starter password** (the `ADMIN_PASSWORD` set in Vercel, until you change it). The dashboard then asks you to **choose your own password** (and an email, for resets). From then on you sign in with your name and your own password; your wife does the same with hers.
 
 **Settings > Password & security** lists everyone who can sign in. **Reset** makes that person use the starter password again next time (handy if your wife forgets hers); **Remove** takes them off. The **starter password** can be changed there too.
 
@@ -322,14 +424,20 @@ Every phone and computer that's signed in is listed with when it was last used. 
 
 > **Tip:** Never change AUTH_SECRET in Vercel once you have real orders: it's the key the customer details are locked with.
 
+<sub>[Back to contents](#contents)</sub>
+
 <a id="live"></a>
+
 ### Live now
 
 _How many people are on the shop this minute, and who's signed in to the dashboard._
 
 The **Live now** box on the Dashboard updates every 20 seconds: how many shoppers are on the site and which pages they're looking at, plus who's signed in to the dashboard right now (for example you on your iPhone and your wife on hers). Move or hide it in **Customize dashboard**.
 
+<sub>[Back to contents](#contents)</sub>
+
 <a id="discounts"></a>
+
 ### Discounts, codes and gift cards
 
 _Promo codes, sending them to customers, military and bulk discounts, gift cards, cart reminders._
@@ -353,7 +461,10 @@ If someone types their email on the checkout page and leaves without paying, the
 
 > **Tip:** Codes, gift cards and reminders need Stripe connected; emails need email set up (Setup > Tracking emails).
 
+<sub>[Back to contents](#contents)</sub>
+
 <a id="labels"></a>
+
 ### Shipping labels
 
 _Buy and print postage from an order; the tracking number fills itself in._
@@ -366,7 +477,10 @@ _Buy and print postage from an order; the tracking number fills itself in._
 
 > **Tip:** Shippo charges the postage only, at discounted rates, with no monthly fee.
 
+<sub>[Back to contents](#contents)</sub>
+
 <a id="blanks"></a>
+
 ### Blanks (stock to engrave)
 
 _Count the plain pieces you engrave and get warned before you run out._
@@ -375,7 +489,10 @@ On **Blanks**, add each kind you keep on the shelf (Stanley 40 oz black, slate c
 
 Then in **Products**, choose the blank next to each size (or for the whole item). Every sale takes one off the shelf, you get a notification when it runs low, and a size with none left shows as **Sold out** in the shop until you add more.
 
+<sub>[Back to contents](#contents)</sub>
+
 <a id="previews"></a>
+
 ### Previews: design on a photo, 3D, scans and 360°
 
 _Extra ways for customers to see an item, set at the bottom of each item in Products._
@@ -391,10 +508,24 @@ Each one you set up adds a tab above the item's photos. When a customer picks a 
 
 > **Tip:** Free 3D models of products are on Poly Pizza (free to use) and Sketchfab (check each model's license). A scan of your own finished piece shows the real thing, which sells best.
 
+<sub>[Back to contents](#contents)</sub>
+
 <a id="chat"></a>
+
 ### Chat (Ask us)
 
 _A chat button on the shop that answers customers' questions from your own answers._
+
+<table>
+<tr>
+<td><img src="docs/screenshots/shop-chat.jpg" alt="What customers see"></td>
+<td><img src="docs/screenshots/admin-chat.jpg" alt="Where you write the answers"></td>
+</tr>
+<tr>
+<td align="center"><sub>What customers see</sub></td>
+<td align="center"><sub>Where you write the answers</sub></td>
+</tr>
+</table>
 
 Customers tap **Ask us** in the corner of the shop and type a question. The chat answers from **your questions & answers** plus what the shop already knows (items, prices, shipping, discounts). It starts with 25 common questions filled in; change them to fit.
 
@@ -437,7 +568,10 @@ In **Chat > Settings & try it**, tick **Let an AI write the replies** and pick a
 
 > **Tip:** Hide an answer (the switch) instead of deleting it if it's only out of date for now, like a holiday shipping note.
 
+<sub>[Back to contents](#contents)</sub>
+
 <a id="live-chat"></a>
+
 ### Live chat
 
 _Chat with customers on the shop yourself while you're available._
@@ -457,10 +591,17 @@ Switch to **Away**, lock your phone, or close the dashboard and live chat turns 
 
 > **Tip:** Don't want live chat at all? Untick it in **Chat > Settings & try it**.
 
+<sub>[Back to contents](#contents)</sub>
+
 <a id="seasonal"></a>
+
 ### Seasonal banners
 
 _Holiday banners at the top of the shop that come and go by themselves._
+
+<img src="docs/screenshots/admin-seasonal.jpg" alt="One switch per holiday">
+
+<sub>One switch per holiday</sub>
 
 Every holiday is listed with its date this year, and when its banner will show. Flip the switch to turn one on or off. Each one shows for a few days before the holiday (you choose how many), then goes away by itself, every year. Holidays that move (Easter, Mother's Day, Thanksgiving...) are worked out automatically.
 
@@ -470,7 +611,10 @@ While a holiday banner is showing it takes the place of your usual top message. 
 
 > **Tip:** Military dates are in the list too: Armed Forces Day, the Army birthday, and the Military Police Corps birthday (Sept 26). Switch on the ones you want.
 
+<sub>[Back to contents](#contents)</sub>
+
 <a id="link-page"></a>
+
 ### Link page (Socials)
 
 _One link for your Instagram, TikTok and Facebook bio, like Linktree._
@@ -487,7 +631,10 @@ Visitors can share the page with the button in the top corner: copy the link, sa
 
 > **Tip:** **Last 30 days** shows visits and how many times each link was tapped, so you can see what people care about. Your own visits while signed in don't count.
 
+<sub>[Back to contents](#contents)</sub>
+
 <a id="ways-to-pay"></a>
+
 ### Ways to pay (PayPal, Venmo, Cash App, Zelle)
 
 _Take payments without relying only on Stripe._
@@ -512,7 +659,10 @@ Cash App, Venmo or Zelle to your own account, or cash at local pickup. Type your
 
 > **Tip:** Customers type promo and gift card codes in the cart, and they work with every way to pay. Gift cards are the shop's own (no Stripe needed, leftover balance stays on the card); promo codes are made in Stripe, so they need Stripe connected. If a gift card covers the whole order, the customer just presses Place order. The "We accept" pictures in the footer and cart update by themselves.
 
+<sub>[Back to contents](#contents)</sub>
+
 <a id="sales-tax"></a>
+
 ### Sales tax
 
 _Tax added by where each order goes, with every way to pay._
@@ -525,7 +675,10 @@ Promo codes lower the taxable amount; gift cards don't (a gift card is a payment
 
 > **Tip:** Only collect tax where you're registered. A tax preparer can tell you where that is.
 
+<sub>[Back to contents](#contents)</sub>
+
 <a id="sell-online"></a>
+
 ### Sell on Facebook, Instagram & Google
 
 _List your items in Facebook & Instagram Shops, Google Shopping and Pinterest._
@@ -534,10 +687,17 @@ They all read one product list (feed) from your site, so you connect each one on
 
 > **Tip:** Items need a photo and a price to be listed. Customers still check out on your site.
 
+<sub>[Back to contents](#contents)</sub>
+
 <a id="site-health"></a>
+
 ### Site health and backups
 
 _What's working, backups, and alerts if the site goes down._
+
+<img src="docs/screenshots/admin-health.jpg" alt="Green is good, orange is worth a look, red needs fixing">
+
+<sub>Green is good, orange is worth a look, red needs fixing</sub>
 
 Every check shows green, orange (worth a look) or red (fix it). The site checks itself every day and sends your phone a notification if something important breaks.
 
@@ -545,7 +705,10 @@ Every check shows green, orange (worth a look) or red (fix it). The site checks 
 
 **Get told if the site goes down**: follow the 3 steps for UptimeRobot (free). It checks every 5 minutes and emails or pushes an alert to your phone.
 
+<sub>[Back to contents](#contents)</sub>
+
 <a id="customer-accounts"></a>
+
 ### Customer accounts, search and saved items
 
 _What customers see: Your orders, the ♥ and the search._
@@ -556,7 +719,10 @@ The ♥ on every item saves it for later (**Saved items**). The magnifying glass
 
 > **Tip:** Sign-in codes need customer emails switched on (Accounts & keys › Resend).
 
+<sub>[Back to contents](#contents)</sub>
+
 <a id="coming-soon"></a>
+
 ### What's to come
 
 _Show customers what you're working on and find out what they want most._
@@ -567,7 +733,10 @@ Customers tap **I want this** (counted once per phone) and can leave their email
 
 > **Tip:** When something's ready: add it in Products, email the people waiting, then hide or delete it here.
 
+<sub>[Back to contents](#contents)</sub>
+
 <a id="team-chat"></a>
+
 ### Team chat
 
 _Message each other inside the dashboard._
@@ -576,7 +745,10 @@ A private chat for the people who run the shop; customers never see it. When one
 
 The quick buttons send common ones in one tap: "I've got it", "Can you take this one?", "On my way to the shop", "Order's packed and ready". The top of the page shows who's signed in right now.
 
+<sub>[Back to contents](#contents)</sub>
+
 <a id="hiding"></a>
+
 ### Hide instead of delete
 
 _Take text, steps, photos, links or chat answers off the shop without losing them._
@@ -589,7 +761,10 @@ Most things have an **eye** or **Shown / Hidden** switch. Hidden things stay sav
 - **Links**: the eye next to a link.
 - **Chat**: the switch next to an answer.
 
+<sub>[Back to contents](#contents)</sub>
+
 <a id="links"></a>
+
 ### Links (Facebook, Instagram, phone...)
 
 _Your social pages and contact links, each with its own icon._
@@ -598,7 +773,10 @@ In **Words & logos > Links**, tap **Add link**, pick an icon (Facebook, Instagra
 
 They show in the shop's footer and anywhere you add a Links section.
 
+<sub>[Back to contents](#contents)</sub>
+
 <a id="codes"></a>
+
 ### Order codes, QR codes, packing slips and labels
 
 _One code per order that ties the receipt, packing slip and box together._
@@ -614,7 +792,10 @@ Every order gets an **order code** like `DFC1042-7KQ3` (your initials, the order
 
 Real **UPC** barcodes (the ones stores scan) have to be bought from GS1 for each product; you don't need them to sell online. The Code 128 barcodes used here are free and work with any scanner.
 
+<sub>[Back to contents](#contents)</sub>
+
 <a id="insights"></a>
+
 ### Insights (charts)
 
 _Charts of sales, what's selling, busy hours and where orders ship._
@@ -627,7 +808,10 @@ _Charts of sales, what's selling, busy hours and where orders ship._
 
 Tap the buttons at the top to show or hide each chart; the phone remembers your choice. Pick 7, 30, 90 or 365 days at the top right.
 
+<sub>[Back to contents](#contents)</sub>
+
 <a id="watermark"></a>
+
 ### Watermark
 
 _Stamp your name or logo on shop photos, on or off at any time._
@@ -636,7 +820,10 @@ In **Look & layout > Watermark**, tick **Stamp a watermark on shop photos**. Cho
 
 Your original photos are never changed, so switching it off brings the clean photos straight back. It covers item photos, and Our work and design artwork if you tick those. Your logo, banner and customers' review photos are never stamped, and the product list for Facebook and Google always uses clean photos.
 
+<sub>[Back to contents](#contents)</sub>
+
 <a id="advertising"></a>
+
 ### Advertising and getting found
 
 _Facebook and Instagram Shop, Google free listings, sharing._
@@ -648,7 +835,10 @@ _Facebook and Instagram Shop, Google free listings, sharing._
 
 > **Tip:** Post finished pieces in your Facebook group with a link to the item. Items with a 3D view or a 360° spin are great to share.
 
+<sub>[Back to contents](#contents)</sub>
+
 <a id="pages"></a>
+
 ### Pages & menu
 
 _Add, remove, rename and order the shop's pages._
@@ -662,7 +852,10 @@ _Add, remove, rename and order the shop's pages._
 
 Tap **Save changes** when done. Policy pages (shipping, returns, privacy...) are edited in **Words & logos > Policies**.
 
+<sub>[Back to contents](#contents)</sub>
+
 <a id="customize"></a>
+
 ### Customize dashboard
 
 _Colors, dark mode, home screen sections, menu order and the phone's bottom bar._
@@ -673,7 +866,10 @@ _Colors, dark mode, home screen sections, menu order and the phone's bottom bar.
 
 These only change your dashboard, never the shop. **Reset to default** puts everything back. The shop icon in the top bar opens your shop in a new tab.
 
+<sub>[Back to contents](#contents)</sub>
+
 <a id="requests"></a>
+
 ### Custom order requests
 
 _The request form, quoting a price, and saying no politely._
@@ -689,7 +885,10 @@ The heading, intro, the notice above the form, and the list of kinds of pieces a
 
 > **Tip:** The notice tells customers up front that not every custom job can be accepted, and that large orders may be possible, so a no doesn't come as a surprise.
 
+<sub>[Back to contents](#contents)</sub>
+
 <a id="reviews"></a>
+
 ### Reviews
 
 _Customer reviews with photos. You approve each one._
@@ -702,10 +901,17 @@ Customers tap **Leave a review** on the home page (or go to /review), pick 1 to 
 
 > **Tip:** Text a happy customer the link yourshop.com/review. A review with a photo of their piece is the best advertising there is.
 
+<sub>[Back to contents](#contents)</sub>
+
 <a id="look"></a>
+
 ### Look & layout
 
 _Themes and page layouts, with a live preview._
+
+<img src="docs/screenshots/admin-themes.jpg" alt="Picking a theme">
+
+<sub>Picking a theme</sub>
 
 Tap a **theme** (colors and fonts) and a **page layout**. The preview at the bottom updates. Customers keep seeing the old look until you tap **Save changes**.
 
@@ -713,7 +919,7 @@ Tap a **theme** (colors and fonts) and a **page layout**. The preview at the bot
 
 - **Military**: Olive Drab, OCP Field, Dress Blues, Black & Gold (Army colors with stars), Desert Camo and Woodland Camo.
 - **Police**: Military Police (MP green and gold with a black armband-style header), Thin Blue Line, and Night Patrol (dark).
-- **USA & support**: Old Glory (flag navy and red), Americana (faded denim and barn red with stripes) and Yellow Ribbon (Support Our Troops yellow and navy).
+- **USA & support**: Dube Family (black, gold and flag red, matched to the logo), Old Glory (flag navy and red), Americana (faded denim and barn red with stripes) and Yellow Ribbon (Support Our Troops yellow and navy).
 - **Workshop**: Burnt Birch (plywood and laser-burn brown), Maple & Walnut, Etched Slate (slate and copper) and Brass & Leather.
 - **Plain**: Clean Dispatch, for a modern look with no theme.
 
@@ -728,7 +934,10 @@ Tap a **theme** (colors and fonts) and a **page layout**. The preview at the bot
 
 Every layout splits the shop into pages instead of one long scroll: a home page (welcome, featured items, categories, a short about), a **Shop** page with category tabs and page numbers, plus **About** and **Contact** pages.
 
+<sub>[Back to contents](#contents)</sub>
+
 <a id="settings"></a>
+
 ### Settings
 
 _Store options, checkout, notifications, password and your accounts._
@@ -755,7 +964,10 @@ Orders over the free-shipping amount ship free. **Local pickup** adds a pickup c
 
 Go to your site address with `/admin` on the end, or tap the **version and build number** at the very bottom of any shop page 15 times quickly. There's no visible login link, so customers never find it. On a phone, add the dashboard to your home screen (see **The phone app**).
 
+<sub>[Back to contents](#contents)</sub>
+
 <a id="keys"></a>
+
 ### Accounts & keys
 
 _One spot for every service: sign-in links, API keys, saved logins and your own links._
@@ -776,7 +988,10 @@ An API key is a long password that lets the shop talk to another service. Paste 
 
 > **Tip:** A key that says **Set in Vercel** is an environment variable in Vercel; those always win. Change them in Vercel > Settings > Environment Variables.
 
+<sub>[Back to contents](#contents)</sub>
+
 <a id="inbox"></a>
+
 ### Inbox
 
 _Messages from your shop's contact form._
@@ -785,7 +1000,10 @@ When a customer fills in the form on your shop's **Contact** page, the message l
 
 Turn the form on or off in **Settings > Checkout & emails**.
 
+<sub>[Back to contents](#contents)</sub>
+
 <a id="discount-codes"></a>
+
 ### Discounts
 
 _Coupons and promo codes, made in Stripe._
@@ -797,7 +1015,10 @@ _Coupons and promo codes, made in Stripe._
 
 This page lists your codes, how many times each was used, and the total discounted. Each order shows the code that was used.
 
+<sub>[Back to contents](#contents)</sub>
+
 <a id="notifications"></a>
+
 ### Notifications
 
 _New orders, refunds and low stock._
@@ -806,9 +1027,14 @@ The bell at the top shows a gold number when something new happens. Everything i
 
 To get them on your phone, see **Put the dashboard on your iPhone**.
 
+<sub>[Back to contents](#contents)</sub>
+
+---
+
 ## GitHub
 
 <a id="site-variables"></a>
+
 ### The backup file on GitHub
 
 _A copy of every word, price, product and setting, with history._
@@ -817,7 +1043,10 @@ Once a GitHub token is added (Setup), every change you save in the dashboard is 
 
 You never need to open it. If you do edit it by hand on GitHub, only the values you change are applied, and whichever was changed last (the file or the dashboard) wins. If the file has a mistake, Vercel won't publish it and the current site stays up.
 
+<sub>[Back to contents](#contents)</sub>
+
 <a id="edit-points"></a>
+
 ### Code edit points
 
 _Labeled spots in the code for bigger changes._
@@ -826,9 +1055,14 @@ For things the variables file can't do (new themes, menu links, checkout options
 
 > **Tip:** Passwords and keys never go in any file. They live in Vercel > Settings > Environment Variables.
 
+<sub>[Back to contents](#contents)</sub>
+
+---
+
 ## Payments & services
 
 <a id="payments"></a>
+
 ### Payments: Stripe, Apple Pay, Google Pay
 
 _How customers pay and how you get paid._
@@ -852,7 +1086,10 @@ Customers can type promo codes made in Stripe (see **Discounts**). If you turn o
 
 Open the order, tap **Open in Stripe**, and refund it there. The order here switches to **Refunded** by itself.
 
+<sub>[Back to contents](#contents)</sub>
+
 <a id="stripe-products"></a>
+
 ### Selling items made in Stripe
 
 _Make products in Stripe and they appear in the shop._
@@ -877,21 +1114,38 @@ Archiving or deleting a product in Stripe hides it in the shop. Past orders keep
 
 > **Tip:** Test-mode products and live-mode products are separate in Stripe. When you go live, make your products again in live mode.
 
+<sub>[Back to contents](#contents)</sub>
+
 <a id="services"></a>
+
 ### GitHub, Vercel and storage
 
 _Where the site lives and where your data is kept._
 
 - **GitHub** holds the site's files. Every change there makes Vercel publish a new version.
 - **Vercel** hosts the site. **Deployments** shows each version; you can roll back to an earlier one. **Settings > Environment Variables** holds your password and keys.
-- **Supabase** (Vercel > Storage) is the database and photo storage. The site creates its own table and photo folder the first time it runs. Open it from Vercel > Storage if you ever want to look inside.
+- **Supabase** is the database and photo storage. Its table and photo folder are made once during setup, by running `supabase/schema.sql` in Supabase's SQL Editor. Open your project on supabase.com if you ever want to look inside.
 
 > **Tip:** Your owner password is the `ADMIN_PASSWORD` setting in Vercel. To change it, edit it there and redeploy.
 
+<sub>[Back to contents](#contents)</sub>
+
 <a id="customer-view"></a>
+
 ### What customers see
 
 _A walk through the shop from a customer's side._
+
+<table>
+<tr>
+<td><img src="docs/screenshots/shop-product.jpg" alt="An item's page"></td>
+<td><img src="docs/screenshots/shop-cart.jpg" alt="The cart"></td>
+</tr>
+<tr>
+<td align="center"><sub>An item's page</sub></td>
+<td align="center"><sub>The cart</sub></td>
+</tr>
+</table>
 
 1. The home page shows your banner, headline, patch or logo, featured items, categories and the start of your story, arranged by your chosen layout.
 2. **Shop** lists everything for sale, with a tab for each category. **Our work** shows finished pieces with photos and descriptions. **About** has your full story and **Contact** has your details and the message form.
@@ -906,9 +1160,14 @@ _A walk through the shop from a customer's side._
 
 There's no link to the dashboard on the shop. The hidden way in is tapping the version number at the bottom 15 times, and it still needs your password (and your PIN, if the lock screen is on). Search engines are told not to list it.
 
+<sub>[Back to contents](#contents)</sub>
+
+---
+
 ## Troubleshooting
 
 <a id="faq"></a>
+
 ### Common problems
 
 _Quick fixes for things that go sideways._
@@ -931,7 +1190,7 @@ Check that the database step on **Setup** is green (Supabase connected). Use JPG
 
 #### My changes disappear after a while
 
-The database step on **Setup** needs to be green. If it says it's saving to this computer only, connect Supabase in Vercel > Storage and redeploy.
+The database step on **Setup** needs to be green. If it says it's saving to this computer only, check `SUPABASE_URL` and `SUPABASE_SECRET_KEY` in Vercel > Settings > Environment Variables, then redeploy.
 
 #### A product I made in Stripe isn't showing
 
@@ -947,8 +1206,14 @@ Open **Settings > Accounts & links**. The GitHub box shows the last save and any
 
 #### I forgot my password
 
-If you never changed it in Settings: in Vercel > your project > Settings > Environment Variables, edit `ADMIN_PASSWORD`, then redeploy (Deployments > ⋯ > Redeploy). If you changed it in Settings, open Supabase (Vercel > Storage > Open in Supabase) > Table Editor > `shop_kv`, delete the row named `ownerPassword`, and the Vercel password works again.
+If you never changed it in Settings: in Vercel > your project > Settings > Environment Variables, edit `ADMIN_PASSWORD`, then redeploy (Deployments > ⋯ > Redeploy). If you changed it in Settings, open your project on supabase.com > Table Editor > `shop_kv`, delete the row named `ownerPassword`, and the Vercel password works again.
 
 #### Checkout says it isn't switched on
 
 The Stripe key is missing. Paste it on the **Keys** page.
+
+<sub>[Back to contents](#contents)</sub>
+
+---
+
+<sub>Screenshots are from a test copy of the site with demo data.</sub>
